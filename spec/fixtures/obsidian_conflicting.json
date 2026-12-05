@@ -1,0 +1,13 @@
+{
+  "vaults": {
+    "5e17bc59c346d2d2": {
+      "path": "/home/arnaud/projects/ratCanvasLab/logbook",
+      "ts": 1792391862598
+    },
+    "5e0916286a5ac58e": {
+      "path": "/home/arnaud/projects/iosHealthData/logbook",
+      "ts": 1796441705662
+    }
+  },
+  "cli": true
+}

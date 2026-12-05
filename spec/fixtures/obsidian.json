@@ -1,0 +1,14 @@
+{
+  "vaults": {
+    "d5bde267a73050f4": {
+      "path": "/home/arnaud/over/theWorld",
+      "ts": 1792723244239,
+      "open": true
+    },
+    "185770aa4803c890": {
+      "path": "/home/arnaud/T1000/Mitako",
+      "ts": 1793428226734
+    }
+  },
+  "cli": true
+}

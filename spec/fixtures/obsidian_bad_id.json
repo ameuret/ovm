@@ -1,0 +1,7 @@
+{
+  "vaults": {
+    "not-a-hex-id": {
+      "path": "/home/arnaud/somewhere/vault"
+    }
+  }
+}
