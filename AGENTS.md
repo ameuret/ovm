@@ -32,6 +32,9 @@ registered vaults that appear in the GUI dropdown list.
 - Entries are written at the end of a session (or a meaningful chunk of
   work) when the user asks, with sections: Summary, What was done,
   Discoveries, Mistakes, Decisions and arbitration, Open items.
+- The Summary states the outcome only; do not record that the test suite,
+  linter or bundle-audit passed, that is implied by the workflow.
+- Sections with nothing of note are omitted entirely, headline included.
 - Do not list the tracker's remaining open issues in logbook entries;
   the tracker is the source of truth for that.
 - Never edit a closed past entry.
