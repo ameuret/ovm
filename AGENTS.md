@@ -2,15 +2,16 @@
 
 ## Project
 
-Ruby CLI application that manages the obsidian.json file holding the
-registered vaults that appear in the GUI dropdown list. It also wraps
-the official Obsidian CLI to provide missing features such as opening
-a file in a new window leveraging the host OS facilities: xdg-open,
-open, start + obsidian://URI.
+- Ruby CLI application that manages the obsidian.json file holding the
+registered vaults that appear in the GUI dropdown list.
+- It also wraps the official Obsidian CLI to provide missing features
+  such as opening a file in a new window leveraging the host OS
+  facilities: xdg-open, open, start + obsidian://URI.
+- It is packaged as a gem.
 
-```
-bundle exec rspec
-```
+## Testing
+
+- Use rspec and simplecov.
 
 ## Version control
 
