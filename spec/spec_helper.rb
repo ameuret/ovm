@@ -1,9 +1,15 @@
+$LOAD_PATH.unshift File.expand_path("../lib", __dir__)
+
 require "simplecov"
 SimpleCov.start do
   skip "/spec/"
 end
 
+require_relative "support/given"
+
 RSpec.configure do |config|
+  config.include Given
+
   config.expect_with :rspec do |expectations|
     expectations.include_chain_clauses_in_custom_matcher_descriptions = true
   end
