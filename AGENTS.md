@@ -35,6 +35,10 @@ registered vaults that appear in the GUI dropdown list.
 - The Summary states the outcome only; do not record that the test suite,
   linter or bundle-audit passed, that is implied by the workflow.
 - Sections with nothing of note are omitted entirely, headline included.
+- The `Open items` section is for non-blocking points to consider about
+  things that surfaced during the development of the last features. Do not
+  use it for pending workflow actions — especially never mention that the
+  commit or push is still pending.
 - Do not list the tracker's remaining open issues in logbook entries;
   the tracker is the source of truth for that.
 - Never edit a closed past entry.
@@ -58,7 +62,9 @@ registered vaults that appear in the GUI dropdown list.
   spec/support/given.rb, included via spec_helper), not as `expect` calls;
   reserve `expect` for the behavior under test.
 - Use standardrb as a linter.
-- Use reek to get insights about refactoring opportunities.
+- Use reek to get insights about refactoring opportunities. Reek's
+  warnings must be reviewed with the user, along with the agent's
+  assessment, before acting on them.
 
 ## Security
 

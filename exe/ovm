@@ -1,0 +1,10 @@
+#!/usr/bin/env ruby
+
+# Make the sibling lib/ loadable when running from a source checkout; when
+# installed as a gem, the gem's lib is already on the load path (no-op).
+lib = File.expand_path("../lib", __dir__)
+$LOAD_PATH.unshift(lib) unless $LOAD_PATH.include?(lib)
+
+require "ovm/cli"
+
+exit OVM::CLI.run(ARGV)
