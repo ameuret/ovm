@@ -40,6 +40,8 @@ registered vaults that appear in the GUI dropdown list.
 
 ## GitHub issues
 
+- A commit that fixes an issue must mention `closes #n` in its message
+  (e.g. `closes #1`) so GitHub links the commit to the issue.
 - When an issue is fixed, close it with `gh issue close` (reason
   completed) and a short comment referencing the fixing commit.
 - Closing comments are prefixed with the robot head emoji (🤖).
