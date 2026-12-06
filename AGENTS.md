@@ -23,9 +23,9 @@ registered vaults that appear in the GUI dropdown list.
 
 ## Logbook
 
-- Session history lives in `logbook/` (see `logbook/README.md` for the
-  full conventions). One append-only file per session: `OVM-NNN.md`,
-  next free number after the highest existing entry.
+- Session history lives in `logbook/`. 
+  One append-only file per session: `OVM-NNN.md`, next free number after
+  the highest existing entry.
 - An index file (OVM-index.md) is maintained to support progressive
   discovery of the project history. One-line MD link per logbook entry:
   `[Session 4: Security-hardened sanitizer with explicit suspicion](OVM-0004.md)`
